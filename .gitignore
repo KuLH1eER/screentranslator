@@ -1,0 +1,6 @@
+config.json
+*.log
+history.db
+__pycache__/
+dist/
+build/
